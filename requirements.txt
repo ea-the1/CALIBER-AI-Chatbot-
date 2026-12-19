@@ -1,0 +1,6 @@
+streamlit
+SpeechRecognition
+audioop-lts
+ollama
+requests
+reportlab
