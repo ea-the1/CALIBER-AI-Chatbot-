@@ -69,19 +69,19 @@ These concepts are used throughout the project to manage data, process user inpu
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/ea-the1/CALIBER-AI-Chatbot-.git
 ```
 
 ### 2. Open the Project Folder
 
 ```bash
-cd CALIBER-AI
+cd CALIBER-AI-Chatbot-
 ```
 
 ### 3. Create a Virtual Environment
 
 ```bash
-python -m venv .venv
+.venv\Scripts\activate
 ```
 
 ### 4. Activate the Virtual Environment
