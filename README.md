@@ -66,6 +66,12 @@ These concepts are used throughout the project to manage data, process user inpu
 
 ## ⚙️ Installation and Setup
 
+### Requirements
+
+- Python 3.10 or later
+- Ollama
+- Internet connection for online features
+
 ### 1. Clone the Repository
 
 ```bash
@@ -81,7 +87,7 @@ cd CALIBER-AI-Chatbot-
 ### 3. Create a Virtual Environment
 
 ```bash
-.venv\Scripts\activate
+python -m venv .venv
 ```
 
 ### 4. Activate the Virtual Environment
@@ -121,7 +127,7 @@ The application will open in your web browser.
 ## 📂 Project Structure
 
 ```text
-CALIBER-AI/
+CALIBER-AI-Chatbot-/
 │
 ├── app.py
 ├── requirements.txt
@@ -141,10 +147,11 @@ It combines fundamental Python programming concepts with practical technologies 
 
 Academic Project – Programming for AI
 
-## 📌 Note
+## 📌 Important Notes
 
 - Ollama must be installed and running.
 - The Qwen model must be downloaded before using the assistant.
 - An internet connection is required for Wikipedia search and online speech recognition.
 - Voice availability depends on the browser and installed system voices.
 - The AI model runs locally through Ollama.
+- No paid AI API key is required.
